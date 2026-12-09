@@ -843,6 +843,18 @@ html body #modal #modalbox .pbtns .btn.on{background:#fb923c!important;color:#1a
 .psct small{line-height:1.25;min-height:28px;display:flex;align-items:center;text-align:center}
 .psct .psqv{font-size:17px}
 .psct .warn{background:#f59e0b;color:#1a1a1a}.psct .warn small{opacity:.8}
+/* v1.6.36: contrasti nei temi chiari/gialli */
+html body #modal #modalbox .psct .warn,html body #modal #modalbox .psct .warn small,html body #modal #modalbox .psct .warn .psqv{color:#1a1a1a!important}
+html body #modal #modalbox .psct .warn small{opacity:.85}
+html body #modal #modalbox .pbtns .btn.r,html body #modal #modalbox .pbtns .btn.r small{color:#fff!important}
+html body #modal #modalbox .pbtns .btn.r small{opacity:.95}
+.psab.none{opacity:1}.psab.none span{opacity:.7}
+html body #app .pftb button:not(.on){color:var(--tTS,inherit)!important}
+html body #app #main:has(>.pitchw) .card .pl .pn,html body #app #main:has(>.pitchw) .card .pl .ps,html body #app #main:has(>.pitchw) .card .pl .ps *{color:#fff!important}
+html body #app #main:has(>.pitchw) .card .pl .ps{opacity:.8}
+html body #app #main:has(>.pitchw) .card .pl,html body #app #main .rqr{background:linear-gradient(90deg,rgba(0,0,0,.84),rgba(0,0,0,.72))}
+html body #app #main .rqr .o5{color:#ff6b6b!important}
+html body #app #main:has(>.pitchw) .card .pl .ov.o1{color:#22c55e!important}html body #app #main:has(>.pitchw) .card .pl .ov.o2{color:#a3e635!important}html body #app #main:has(>.pitchw) .card .pl .ov.o3{color:#fbbf24!important}html body #app #main:has(>.pitchw) .card .pl .ov.o4{color:#fb923c!important}html body #app #main:has(>.pitchw) .card .pl .ov.o5{color:#ff6b6b!important}
 .psds td,.psds th{padding:7px 2px}.psds .pssq{display:flex;align-items:center;gap:6px;white-space:nowrap}.psds th.l,.psds td.l{text-align:left}
 .cD .ldm{position:absolute;left:0;right:0;top:52%;display:flex;flex-direction:column;align-items:center;padding:0 24px;animation:iFade .45s .1s both}
 .cD .ldm .icr{color:#8b97b5;font-size:11px;line-height:1.6;margin:0}
@@ -1498,6 +1510,10 @@ html.th:not(.inm) #modal .box .hzt,html.th:not(.inm) #modal .box .hzm{color:var(
 .mpt.v{border-style:dashed;background:rgba(0,0,0,.35);color:#fff;border-color:#fff}.mpt.v b{font-size:9px}
 .mb{position:absolute;font-style:normal;font-size:10px;line-height:1;z-index:3}
 .mb.y{left:-7px;bottom:3px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.55))}
+.mb.n{left:-9px;bottom:-2px;font-size:8px;font-weight:800;letter-spacing:.2px;padding:1px 3px;border-radius:5px;background:var(--ic);color:#fff;border:1px solid #fff;line-height:1.1}
+.tkin{display:flex;align-items:center;gap:8px;min-height:32px;padding:2px 2px}.tkin .tkih{font-size:10px;font-weight:800;white-space:nowrap;opacity:.85}.tkin .tkit{font-size:11px;opacity:.7;line-height:1.2}
+.tkin .tkic{display:flex;gap:4px;flex:1;min-width:0}.tkin button{flex:1 1 0;max-width:50%;height:28px;border-radius:14px;border:1px solid rgba(128,128,128,.55);background:rgba(128,128,128,.14);color:inherit;font-size:11px;font-weight:700;white-space:nowrap;padding:0 4px;cursor:pointer}
+.tkin button.on{background:var(--ic);border-color:var(--ic);color:#fff}.tkin button.full{opacity:.4}
 .mb.i{right:-7px;top:0;color:#d4262c;font-weight:900;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff}
 .mb.a{right:-7px;top:12px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
 .mb.u{right:-7px;top:12px;width:13px;height:13px;border-radius:50%;background:#16a34a;color:#fff;font-size:8px;display:grid;place-items:center;font-weight:900;border:1px solid #fff}
@@ -2252,7 +2268,7 @@ function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&a
 (function(){ try{ ["gesturestart","gesturechange","gestureend"].forEach(function(e){ document.addEventListener(e,function(ev){ ev.preventDefault(); },{passive:false}); });
   }catch(e){} })();
 
-var APP_VER="1.6.35";
+var APP_VER="1.6.36";
 function pl(n,s,p){ return n+" "+(n===1?s:p); }
 
 const DATA_CLUBS=[{"id":"c01","n":"Paris Saint-Germain","s":"PSG","v":0,"div":"D1","c1":"#004170","c2":"#da291c"},{"id":"c02","n":"Barcelona","s":"BAR","v":0,"div":"D1","c1":"#a50044","c2":"#004d98"},{"id":"c03","n":"Real Madrid","s":"RMA","v":0,"div":"D1","c1":"#f2f2f2","c2":"#1a3a8a"},{"id":"c04","n":"Bayern München","s":"BAY","v":0,"div":"D1","c1":"#dc052d","c2":"#ffffff"},{"id":"c05","n":"Arsenal","s":"ARS","v":0,"div":"D1","c1":"#ef0107","c2":"#ffffff"},{"id":"c06","n":"Manchester City","s":"MCI","v":0,"div":"D1","c1":"#6cabdd","c2":"#1c2c5b"},{"id":"c07","n":"Liverpool","s":"LIV","v":0,"div":"D1","c1":"#c8102e","c2":"#f6eb61"},{"id":"c08","n":"Inter","s":"INT","v":0,"div":"D1","c1":"#0a3d91","c2":"#000000"},{"id":"c09","n":"Atletico Madrid","s":"ATM","v":0,"div":"D2","c1":"#cb3524","c2":"#ffffff"},{"id":"c10","n":"Manchester United","s":"MUN","v":0,"div":"D2","c1":"#da291c","c2":"#fbe122"},{"id":"c11","n":"Borussia Dortmund","s":"BVB","v":0,"div":"D2","c1":"#fde100","c2":"#000000"},{"id":"c12","n":"Chelsea","s":"CHE","v":0,"div":"D2","c1":"#034694","c2":"#ffffff"},{"id":"c13","n":"Milan","s":"MIL","v":0,"div":"D2","c1":"#fb090b","c2":"#000000"},{"id":"c14","n":"Napoli","s":"NAP","v":0,"div":"D2","c1":"#12a0d7","c2":"#ffffff"},{"id":"c15","n":"Juventus","s":"JUV","v":0,"div":"D2","c1":"#111111","c2":"#ffffff"},{"id":"c16","n":"Fenerbahce","s":"FEN","v":0,"div":"D2","c1":"#fcd116","c2":"#1a2a6c"},{"id":"c17","n":"Bayer Leverkusen","s":"B04","v":0,"div":"D3","c1":"#e32221","c2":"#000000"},{"id":"c18","n":"Flamengo","s":"FLA","v":0,"div":"D3","c1":"#d4001f","c2":"#000000"},{"id":"c19","n":"Porto","s":"POR","v":0,"div":"D3","c1":"#003893","c2":"#ffffff"},{"id":"c20","n":"Galatasaray","s":"GAL","v":0,"div":"D3","c1":"#e30613","c2":"#fdb913"},{"id":"c21","n":"Sporting Lisboa","s":"SCP","v":0,"div":"D3","c1":"#008057","c2":"#ffffff"},{"id":"c22","n":"Benfica","s":"BEN","v":0,"div":"D3","c1":"#e83030","c2":"#ffffff"},{"id":"c23","n":"Olympiakos","s":"OLY","v":0,"div":"D3","c1":"#d2122e","c2":"#ffffff"},{"id":"c24","n":"PSV Eindhoven","s":"PSV","v":0,"div":"D3","c1":"#e2001a","c2":"#ffffff"},{"id":"c25","n":"AS Monaco","s":"ASM","v":0,"div":"D4","c1":"#e51b24","c2":"#ffffff"},{"id":"c26","n":"Palmeiras","s":"PAL","v":0,"div":"D4","c1":"#006437","c2":"#ffffff"},{"id":"c27","n":"Ajax","s":"AJA","v":0,"div":"D4","c1":"#d2122e","c2":"#ffffff"},{"id":"c28","n":"Besiktas","s":"BES","v":0,"div":"D4","c1":"#111111","c2":"#ffffff"},{"id":"c29","n":"River Plate","s":"RIV","v":0,"div":"D4","c1":"#f2f2f2","c2":"#d4001f"},{"id":"c30","n":"Al Nassr","s":"NAS","v":0,"div":"D4","c1":"#fdd51c","c2":"#0a2d8c"},{"id":"c31","n":"Boca Juniors","s":"BOC","v":0,"div":"D4","c1":"#0a3a8a","c2":"#fcd116"},{"id":"c32","n":"Santos","s":"SAN","v":0,"div":"D4","c1":"#f2f2f2","c2":"#111111"},{"id":"c33","n":"Inter Miami","s":"MIA","v":0,"div":"NL","c1":"#f7b5cd","c2":"#231f20"},{"id":"c34","n":"Panathinaikos","s":"PAN","v":0,"div":"NL","c1":"#0b7a3b","c2":"#ffffff"},{"id":"c35","n":"Celtic","s":"CEL","v":0,"div":"NL","c1":"#138a4a","c2":"#ffffff"},{"id":"c36","n":"América","s":"AME","v":0,"div":"NL","c1":"#ffd200","c2":"#0a2a6c"},{"id":"c37","n":"Raja Casablanca","s":"RAJ","v":0,"div":"NL","c1":"#00843d","c2":"#ffffff"},{"id":"c38","n":"Copenhagen","s":"FCK","v":0,"div":"NL","c1":"#f2f2f2","c2":"#1f3a7a"},{"id":"c39","n":"Shakhtar Donetsk","s":"SHA","v":0,"div":"NL","c1":"#f68b1f","c2":"#000000"},{"id":"c40","n":"LA Galaxy","s":"LAG","v":0,"div":"NL","c1":"#00245d","c2":"#ffd200"}];
@@ -2967,6 +2983,7 @@ function playSegment(M){
   function endMinute(old){ var um=M.um||(M.um={}),fr=[],c; um[old]=0; for(c=t0+m;c>t0&&fr.length<3;c--){ if(!um[c]) fr.push(c); } var r=fr.length?fr[ri(0,fr.length-1)]:old; um[r]=1; return r; }
   // gioca il tratto [cur,tt] con gli uomini effettivamente in campo: un rosso o un infortunio spezzano il segmento al minuto reale
   function playTo(tt){ var len=tt-cur; if(len<=0) return; var from=cur; cur=tt;
+    [M.h,M.a].forEach(function(tt){ if(tt.mine&&G.ins) onPitch(tt).forEach(function(q){ var k=G.ins[q.pid]; if(k&&insAllowed(q.role).indexOf(k)>=0) (tt.insUsed=tt.insUsed||{})[q.pid]=1; }); }); // istruzione attiva in campo anche per un solo tratto: la fatica si paga comunque
     var rh=ratings(M.h,M.a), ra=ratings(M.a,M.h);
     var c=rh.m/(rh.m+ra.m), pace=(tempoOf(M.h.tac)+tempoOf(M.a.tac))/2;
     var lh=BASE_L*(len/90)*ampPow(rh.a/ra.d*nrm)*Math.pow(2*c,.6)*hf*M.fh*pace;
@@ -3076,6 +3093,7 @@ function doSub(M,t,outId,inId,forced,mn){
   if(!forced&&t.subs>=3) return false;
   if(!forced||true){ t.subs++; }
   if(t.bench.indexOf(inId)>=0) t.bench.splice(t.bench.indexOf(inId),1);
+  if(t.mine&&G.ins&&G.ins[outId]) delete G.ins[outId];
   s.out=false; s.pid=inId; t.mins[inId]=t.mins[inId]||0; t.used.push(outId); if(t.ext[outId]==null) t.ext[outId]=mn; t.ent[inId]=mn;
   if(!s.sub) s.sub=[]; return true; }
 function aiSubs(M,t){
@@ -3118,7 +3136,7 @@ function finishMatch(M){
       if(wasInj) p.inj--; if(wasSusp) p.susp--;
       if(played[p.id]){ var mn=t.mins[p.id]||0; p.st.a++; p.cr.a++;
         var e0=t.ent[p.id]!=null?t.ent[p.id]:0, x0=t.ext[p.id]!=null?t.ext[p.id]:90;
-        var insP=mineTeam&&G.ins&&G.ins[p.id], addS=insP?(x0-e0>45?2:1):(x0-e0>45?1:0); // costo fatica: chi gioca più di 45 minuti paga 1 (con istruzione 2); con istruzione paga 1 anche chi gioca meno
+        var insP=mineTeam&&((G.ins&&G.ins[p.id])||(t.insUsed&&t.insUsed[p.id])), addS=insP?(x0-e0>45?2:1):(x0-e0>45?1:0); // costo fatica: chi gioca più di 45 minuti paga 1 (con istruzione 2); con istruzione paga 1 anche chi gioca meno
         if(addS){ p.stk+=addS; if(p.stk>=infStkThr(cid)){ p.cond=Math.max(1,p.cond-1); p.stk=insP?p.stk-infStkThr(cid):0; } }
       } else if(!wasInj){ p.cond=Math.min(5,p.cond+((mineTeam&&G.coach.trait==="Preparatore")?2:1)); }
       var y=t.yel[p.id]||0; if(y){ p.yc+=(y>=2?1:y); }
@@ -4385,7 +4403,7 @@ function askBuy(pid){ var p=G.players[pid],pr=buyPrice(p),blk=buyBlock(p); UI.bu
       '<div class="brow"><span>Costo (25% del valore)</span><b>'+fm(pr)+'</b></div><input type="number" id="offer" value="'+pr+'" style="display:none">')+
     '<div class="brow"><span>Budget dopo '+(p.club?'l\'acquisto':'l\'ingaggio')+'</span><b id="bhint"></b></div>'+(blk?'<div class="ko bnote">'+blk+'</div>':'')+'</div>'+
     '<div class="row" style="margin-top:12px"><button class="btn g sp" onclick="closeModal()">Annulla</button><button class="btn sp" '+(blk?"disabled":"")+' onclick="doBuy(\''+pid+'\')">'+(p.club?'🤝 Offri':'🤝 Ingaggia')+'</button></div>',true); buyHint(); }
-function buyHint(){ var e=$("bhint"); if(!e) return; var o=parseFloat($("offer").value)||0, f=freeBal(G.myId)-o; e.textContent=fm(f); e.className=f<0?"ko":""; }
+function buyHint(){ var e=$("bhint"); if(!e) return; var o=parseFloat($("offer").value)||0, p=G.players[UI.buyPid], me=G.myId, n=squadOf(me).length, f=freeBal(me)-o-(p?p.w:0)-(G.phase==="pre"?gestCost(C(me).div,n+1)-gestCost(C(me).div,n):0); /* dopo l'acquisto: anche lo stipendio del nuovo giocatore e la maggiore spesa di gestione */ f=Math.round(f*100)/100; e.textContent=fm(f); e.className=f<0?"ko":""; }
 function doBuy(pid){ var o=parseFloat($("offer").value)||0; var r=buyPlayer(pid,o); saveGame(); modal('<div style="text-align:center;padding:8px" class="'+(r.ok?"ok":"ko")+'">'+esc(r.msg)+'</div><button class="btn w" style="margin-top:12px" onclick="closeModal();render()">OK</button>'); render(); }
 function doRenew(pid,y){ var m=renewPlayer(pid,y); if(typeof m==="string") toast(m); saveGame(); render(); }
 function renewAll(){ var msg=""; G.expiring.slice().forEach(function(id){ var m=renewPlayer(id,true); if(typeof m==="string") msg=m; }); if(msg) toast(msg); saveGame(); render(); }
@@ -4769,7 +4787,7 @@ function evText(e,M){ var n=function(id){return id?esc(playerName(id)):"?";}; va
   if(e.t==="R") return '<div class="ev ko">'+mn+'🟥 '+n(e.pid)+(e.second?' (doppia ammonizione)':"")+'</div>';
   return '<div class="ev wa">'+mn+'✚ '+n(e.pid)+'</div>'; }
 // eventi in due colonne: casa a sinistra, trasferta a destra; ordine: dal più recente (in alto) al meno recente
-function evsHtml(M,list){ list=list.filter(function(e){ return !e.vg&&!(e.t==="V"&&e.k==="pen"&&e.o==="rigore")&&!(e.t==="V"&&e.k==="go"&&e.o==="confermato"); }).reverse(); // dal più recente al meno recente if(!list.length) return '<div class="mut" style="padding:8px 0;text-align:center">…</div>';
+function evsHtml(M,list){ var vko=list.filter(function(x){ return x.t==="V"&&x.k==="go"&&x.o==="annullato"; }); /* gol provvisorio (vg): resta in cronaca col marcatore finche il VAR non lo annulla, poi lo sostituisce "Gol annullato" */ list=list.filter(function(e){ if(e.vg&&(e.vg===2||vko.some(function(x){ return x.pid===e.pid&&x.min===e.min&&x.side===e.side; }))) return false; return !(e.t==="V"&&e.k==="pen"&&e.o==="rigore")&&!(e.t==="V"&&e.k==="go"&&e.o==="confermato"); }).reverse(); // dal più recente al meno recente if(!list.length) return '<div class="mut" style="padding:8px 0;text-align:center">…</div>';
   return list.map(function(e){ if(e.t==="F") return '<div class="ev ko evf">⚠ '+(e.both?'Entrambe le squadre sotto i 7 giocatori: 0-0 a tavolino.':esc(C(e.side==="h"?M.fx.h:M.fx.a).n)+' sotto i 7 giocatori in campo: partita persa 3-0 a tavolino.')+'</div>';
     var t=evText(e,M); return '<div class="evr"><div class="evc">'+(e.side==="h"?t:"")+'</div><div class="evc">'+(e.side==="h"?"":t)+'</div></div>'; }).join(""); }
 function legNote(fx){ if(!fx.ref||!fx.comp||fx.comp==="L"||fx.comp==="G") return ""; var t=tieRef(fx.ref); if(!t||t.l.length!==1) return ""; var l=t.l[0]; return '<div class="mut" style="text-align:center;font-size:12px">Andata: '+(l.h===fx.h?l.gh+" - "+l.ga:l.ga+" - "+l.gh)+'</div>'; }
@@ -4865,12 +4883,13 @@ function renderMatch(){
   bar='<div class="mbar">'+'<button class="btn g" onclick="mTactics()">Tattiche</button><button class="btn sp" id="playbtn" onclick="mPlay()">'+BTN_NAME[M.seg]+'</button></div>';
   $("matchin").innerHTML=mCol(hd,bd,bar); if(M.seg>0) mDown();
   if(UI.glT&&$("matchin").querySelector(".mh.gl")){ var hmin=PT_NAME[M.seg]+(M.seg===2||M.seg===4?" · "+min+"'":""),hh=M.gh,ha=M.ga; setTimeout(function(){ var el=$("matchin")&&$("matchin").querySelector(".mh.gl"); if(el&&UI.M===M&&!UI.anim&&!UI.mres&&!UI.mtac&&M.gh===hh&&M.ga===ha) el.outerHTML=matchHead(M,hh,ha,hmin); },Math.max(0,GLMS-(Date.now()-UI.glT))+60); } }
-function mState(){ var t=myT(UI.M),j=function(x){ return JSON.parse(JSON.stringify(x||{})); }; return {slots:j(t.slots),bench:t.bench.slice(),subs:t.subs,used:t.used.slice(),mins:j(t.mins),ext:j(t.ext),ent:j(t.ent),form:t.form,tac:j(t.tac),gtac:j(G.tac)}; }
+function mState(){ var t=myT(UI.M),j=function(x){ return JSON.parse(JSON.stringify(x||{})); }; return {slots:j(t.slots),bench:t.bench.slice(),subs:t.subs,used:t.used.slice(),mins:j(t.mins),ext:j(t.ext),ent:j(t.ent),form:t.form,tac:j(t.tac),gtac:j(G.tac),ins:j(G.ins)}; }
 function mRestore(S){ var t=myT(UI.M),j=function(x){ return JSON.parse(JSON.stringify(x)); };
   t.slots=j(S.slots); t.bench=S.bench.slice(); t.subs=S.subs; t.used=S.used.slice(); t.mins=j(S.mins); t.ext=j(S.ext); t.ent=j(S.ent); t.form=S.form;
   Object.keys(t.tac).forEach(function(k){delete t.tac[k];}); Object.keys(S.tac).forEach(function(k){t.tac[k]=S.tac[k];});
-  if(G.tac){ Object.keys(G.tac).forEach(function(k){delete G.tac[k];}); Object.keys(S.gtac).forEach(function(k){G.tac[k]=S.gtac[k];}); } }
-function mSig(t){ return JSON.stringify([t.slots.map(function(s){return [s.pid,!!s.out];}),t.bench,t.subs,t.form,t.tac]); }
+  if(G.tac){ Object.keys(G.tac).forEach(function(k){delete G.tac[k];}); Object.keys(S.gtac).forEach(function(k){G.tac[k]=S.gtac[k];}); }
+  if(!G.ins) G.ins={}; Object.keys(G.ins).forEach(function(k){ delete G.ins[k]; }); Object.keys(S.ins||{}).forEach(function(k){ G.ins[k]=S.ins[k]; }); }
+function mSig(t){ return JSON.stringify([t.slots.map(function(s){return [s.pid,!!s.out];}),t.bench,t.subs,t.form,t.tac,G.ins||{}]); }
 function mSnap(){ var M=UI.M; if(UI.msnap&&UI.msnap.M===M&&UI.msnap.seg===M.seg) return;
   UI.msnap=Object.assign({M:M,seg:M.seg},mState()); }
 function mOn(sl){ return sl.filter(function(s){return s.pid&&!s.out;}); }
@@ -4882,6 +4901,8 @@ function mDiff(){ var M=UI.M,t=myT(M),S=UI.msnap,d=[]; if(!S||S.M!==M) return d;
   if(S.form!==t.form) d.push('<b>Modulo:</b> '+S.form+' → '+t.form);
   else { var mv=0; t.slots.forEach(function(s,i){ var o=S.slots[i]; if(s.pid&&!s.out&&o&&o.pid!==s.pid&&a.indexOf(s.pid)>=0) mv++; }); if(mv) d.push('<b>Posizioni:</b> '+mv+' giocator'+(mv>1?"i spostati":"e spostato")); }
   [["Senza palla","def"],["Con palla","att"]].forEach(function(x){ if(S.tac[x[1]]!==t.tac[x[1]]) d.push('<b>'+x[0]+':</b> '+S.tac[x[1]]+' → '+t.tac[x[1]]); });
+  var si=S.ins||{},gi=G.ins||{},iname=function(k){ var x=INS.filter(function(y){return y.k===k;})[0]; return x?x.n:"nessuna"; };
+  Object.keys(Object.assign({},si,gi)).forEach(function(id){ if(si[id]!==gi[id]&&G.players[id]) d.push('<b>Istruzione '+nm(id)+':</b> '+iname(si[id])+' → '+iname(gi[id])); });
   return d; }
 function mTactics(){ mSnap(); UI.mlast=null; UI.mtac=true; UI.mtab="sub"; UI.mtp=null; UI.mprv=null; UI.msel=null; UI.mmsg=null; renderMatch(); $("match").scrollTop=0; }
 function mBack(){ var d=mDiff(); if(!d.length){ mClose(); return; }
@@ -4970,13 +4991,17 @@ function tkField(M,t){ var sel=UI.msel,prv=sel?UI.mprv:null,
     var inner,nm;
     if(!p){ inner='<span class="mcw"><span class="msh"></span><span class="mpt v"><b>'+s.role+'</b></span></span>'; nm='<span class="mnm">vuota</span>'; }
     else { var fit=roleFit(p,s.role),ov=Math.round(effOvr(p,s.role)),
-        bg=(t.yel[p.id]?'<em class="mb y">🟨</em>':'')+(t.inj[p.id]?'<em class="mb i">✚</em>':(abOn(p,s.role)&&ABIL[p.ab]?'<em class="mb a">'+ABIL[p.ab].i+'</em>':''))+(o.bd?'<em class="mb u">↑</em>':'');
+        bg=(t.yel[p.id]?'<em class="mb y">🟨</em>':'')+(t.inj[p.id]?'<em class="mb i">✚</em>':(abOn(p,s.role)&&ABIL[p.ab]?'<em class="mb a">'+ABIL[p.ab].i+'</em>':''))+(o.bd?'<em class="mb u">↑</em>':'')+(insOf(p)&&!o.bd?'<em class="mb n i-'+insOf(p).k+'">'+insOf(p).s+'</em>':'');
       inner='<span class="mcw"><span class="msh'+(s.role==="P"?" gk":"")+'"></span><span class="mpt"><i>'+p.p+(p.p2?'/'+p.p2:"")+'</i><b>'+ov+'</b></span>'+bg+'</span>';
       nm='<span class="mnm'+(fit===2?" oor2":fit===1?" oor1":"")+(p.yc>=3&&avail(p)?" dif":"")+'">'+esc(thn(p.n))+'</span>'+arcR(p.cond,s.role); }
     d+='<div class="tkd'+o.cl+'" style="left:'+q[0]+'%;top:'+q[1]+'%" onclick="fPick(\'f\','+i+')">'+inner+nm+'</div>'; });
   return '<div class="tkf" data-r="'+R+'"><i class="tkl tkmid"></i><i class="tkl tkcc"></i><i class="tkl tkb1"></i><i class="tkl tkb2"></i>'+ln+d+'<span class="tkfr">'+String(t.form).split("").join("-")+'</span></div>'; }
 function tacHead(M,t){ var fx=M.fx,bp=bannerParts(CAL[G.slot]),mn=M.seg?SEG_END[M.seg-1]+"'":"0'";
-  return '<div class="mh tkw"><div class="tkh"><div class="mxt"><div class="tkcg"><div class="mc1">'+esc(bp[0])+'</div><span class="tkmn">'+mn+'</span><div class="mc2">'+esc(bp[1])+'</div></div><div class="tksc">'+crest(fx.h,30)+'<span>'+M.gh+' - '+M.ga+'</span>'+crest(fx.a,30)+'</div></div><div class="tkp">'+tkField(M,t)+'<div class="tkfc"><span class="tkfn'+(t.subs>=3?' z':'')+'" aria-label="Cambi disponibili"><small>CAMBI<br>DISPONIBILI</small><span class="tkfv"><img src="'+EVICO.S+'" alt=""><b>'+(3-t.subs)+'</b></span></span><span class="tkud mun tkfu'+(mDiff().length?'':' off')+'" role="button" aria-label="Annulla cambi" onclick="event.stopPropagation();mUndo()">'+UNDSVG+'</span></div></div>'+tkCmp(t)+'</div></div>'; }
+  return '<div class="mh tkw"><div class="tkh"><div class="mxt"><div class="tkcg"><div class="mc1">'+esc(bp[0])+'</div><span class="tkmn">'+mn+'</span><div class="mc2">'+esc(bp[1])+'</div></div><div class="tksc">'+crest(fx.h,30)+'<span>'+M.gh+' - '+M.ga+'</span>'+crest(fx.a,30)+'</div></div><div class="tkp">'+tkField(M,t)+'<div class="tkfc"><span class="tkfn'+(t.subs>=3?' z':'')+'" aria-label="Cambi disponibili"><small>CAMBI<br>DISPONIBILI</small><span class="tkfv"><img src="'+EVICO.S+'" alt=""><b>'+(3-t.subs)+'</b></span></span><span class="tkud mun tkfu'+(mDiff().length?'':' off')+'" role="button" aria-label="Annulla cambi" onclick="event.stopPropagation();mUndo()">'+UNDSVG+'</span></div></div>'+tkCmp(t)+tkIns(t)+'</div></div>'; }
+function tkIns(t){ var sel=UI.msel,p=sel&&sel.z==="f"&&!fSelVac(t)?fSelP(t):null,al=p?insAllowed(t.slots[sel.k].role):[],cur=p?insOf(p):null,full=!cur&&insCount()>=INS_MAX,n=insCount();
+  if(!p||!al.length) return '<div class="tkin"><span class="tkih">Istruzioni <b>'+n+'/'+INS_MAX+'</b></span><span class="tkit">'+(p?'Nessuna istruzione per questo ruolo.':'Seleziona un giocatore in campo per assegnarla.')+'</span></div>';
+  return '<div class="tkin"><span class="tkih">Istruzione <b>'+n+'/'+INS_MAX+'</b></span><div class="tkic">'+INS.filter(function(x){ return al.indexOf(x.k)>=0; }).map(function(x){ return '<button class="i-'+x.k+(cur&&cur.k===x.k?' on':'')+(full?' full':'')+'" onclick="mIns(\''+p.id+'\',\''+x.k+'\')">'+x.n+'</button>'; }).join('')+'</div></div>'; }
+function mIns(pid,k){ if(!G.ins) G.ins={}; UI.mlast=null; if(G.ins[pid]===k){ delete G.ins[pid]; } else { if(!G.ins[pid]&&insCount()>=INS_MAX){ fMsg('Massimo '+INS_MAX+' istruzioni: toglierne una prima.',1); return; } G.ins[pid]=k; } renderMatch(); }
 function tkRow(t){ var o=UI.mtp,c=function(w,l,v,cl){ return '<div class="tktc '+cl+(o===w?' o':'')+'" onclick="mTp(\''+w+'\')"><small>'+l+'</small><b>'+esc(v)+'</b></div>'; };
   return '<div class="tktr">'+c("form","MODULO",String(t.form).split("").join("-"),"m")+c("def","SENZA PALLA",t.tac.def,"d")+c("att","CON PALLA",t.tac.att,"a")+'</div>'; }
 function tkPanel(t){ var o=UI.mtp; if(!o) return "";
